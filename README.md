@@ -8,7 +8,7 @@
 
 ResumeFit compares your resume with a job description and gives you an ATS-style match score, the skills you're missing, and specific fixes. It runs **entirely in your browser**, so your resume never leaves your device.
 
-🔗 **Live demo:** https://kaushal-o4.github.io/resumefit/?demo
+🔗 **Live demo:** https://kaushal-o4.github.io/resumefit/?demo &nbsp;·&nbsp; ⭐ If ResumeFit helps you, please star the repo!
 
 ![ResumeFit screenshot](docs/screenshot.png)
 
